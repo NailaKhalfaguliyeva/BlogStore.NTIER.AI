@@ -178,7 +178,7 @@ Login is performed using Cookie Authentication.
 ## 🧩 Clean Architecture Benefits
 
 - Extension-based Dependency Injection  
-- Minimal və təmiz `Program.cs`  
+- Minimal and clean `Program.cs`  
 - Reusable UI Components  
 
 ---

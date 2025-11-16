@@ -1,0 +1,31 @@
+﻿@model List<BlogStore_NTIER_AI_EntityLayer.Entities.Comment>
+@{
+    Layout = null;
+}
+
+<h2 class="text-danger">Toxic Comments</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>User</th>
+            <th>Comment</th>
+            <th>Date</th>
+            <th>Toxic Label</th>
+            <th>Score</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CommentId</td>
+                <td>@item.UserNameSurname</td>
+                <td>@item.CommentDetail</td>
+                <td>@item.CommentDate.ToString("dd-MMM-yyyy")</td>
+                <td>@item.ToxicLabel</td>
+                <td>@item.ToxicityScore.ToString("F2")</td>
+            </tr>
+        }
+    </tbody>
+</table>

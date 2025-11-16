@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\BlogStore_NTIER_AI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8887CC-897D-48C9-959D-838EAB2DE250}|BlogStore_NTIER_AI_PresentationLayer\\BlogStore_NTIER_AI_PresentationLayer.csproj|c:\\users\\asus\\source\\repos\\blogstore_ntier_ai\\blogstore_ntier_ai_presentationlayer\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8887CC-897D-48C9-959D-838EAB2DE250}|BlogStore_NTIER_AI_PresentationLayer\\BlogStore_NTIER_AI_PresentationLayer.csproj|solutionrelative:blogstore_ntier_ai_presentationlayer\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\BlogStore_NTIER_AI\\BlogStore_NTIER_AI_PresentationLayer\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "BlogStore_NTIER_AI_PresentationLayer\\Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\BlogStore_NTIER_AI\\BlogStore_NTIER_AI_PresentationLayer\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "BlogStore_NTIER_AI_PresentationLayer\\Controllers\\CommentController.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T16:50:46.614Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

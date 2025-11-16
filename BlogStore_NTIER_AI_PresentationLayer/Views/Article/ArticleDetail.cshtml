@@ -1,0 +1,89 @@
+﻿@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="en">
+
+@await Component.InvokeAsync("_HeadLayoutComponentPartial")
+
+<body>
+
+    @await Component.InvokeAsync("_NavbarLayoutComponentPartial")
+
+    <div class="container mt-3">
+        @if (TempData["CommentSuccess"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert">
+                <strong>Success!</strong> @TempData["CommentSuccess"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        @if (TempData["CommentError"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show shadow-sm" role="alert">
+                <strong>Error!</strong> @TempData["CommentError"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+    </div>
+
+    @await Component.InvokeAsync("_ArticleDetailMainCoverImageComponentPartial", new { id = ViewBag.i })
+
+    <section class="section">
+        <div class="container">
+            <div class="row blog-entries element-animate">
+
+                <div class="col-md-12 col-lg-8 main-content">
+
+                    @await Component.InvokeAsync("_ArticleDetailContentComponentPartial", new { id = ViewBag.i })
+
+                    <div class="pt-5">
+                        <p>
+                            Categories:
+                            <a href="#">Food</a>,
+                            <a href="#">Travel</a>
+                            Tags: <a href="#">#manila</a>, <a href="#">#asia</a>
+                        </p>
+                    </div>
+
+                    @await Component.InvokeAsync("_ArticleDetailCommentListComponentPartial", new { id = ViewBag.i })
+
+                </div>
+
+                <div class="col-md-12 col-lg-4 sidebar">
+
+                    <div class="sidebar-box search-form-wrap">
+                        <form action="#" class="sidebar-search-form">
+                            <span class="bi-search"></span>
+                            <input type="text" class="form-control" id="s" placeholder="Type a keyword and hit enter">
+                        </form>
+                    </div>
+
+                    @await Component.InvokeAsync("_ArticleDetailAboutAuthorComponentPartial", new { id = ViewBag.i })
+                    @await Component.InvokeAsync("_ArticleDetailPopularPostsComponentPartial")
+                    @await Component.InvokeAsync("_ArticleDetailCategoryListComponentPartial")
+
+                    <div class="sidebar-box">
+                        <h3 class="heading">Tags</h3>
+                        <ul class="tags">
+                            <li><a href="#">Education</a></li>
+                            <li><a href="#">Sport</a></li>
+                            <li><a href="#">Coding</a></li>
+                            <li><a href="#">Travel</a></li>
+                            <li><a href="#">Languages</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    @await Component.InvokeAsync("_ArticleDetailFooterComponentPartial")
+    @await Component.InvokeAsync("_ScriptsLayoutComponentPartial")
+
+</body>
+</html>

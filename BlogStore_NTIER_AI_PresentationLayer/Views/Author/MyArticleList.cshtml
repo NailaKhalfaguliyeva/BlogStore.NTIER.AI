@@ -1,0 +1,51 @@
+﻿@model List<BlogStore_NTIER_AI_EntityLayer.Entities.Article>
+@{
+    ViewData["Title"] = "MyArticleList";
+    Layout = "~/Views/Shared/_AuthorLayout.cshtml";
+}
+
+<div class="body-wrapper-inner">
+    <div class="container-fluid">
+        <!--  Row 1 -->
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- Card -->
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title mb-0">My Articles</h4>
+                    </div>
+                    <div class="comment-widgets mb-2 common-widget">
+                        <table class="table table-bordered table-striped mt-3">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Title</th>
+                                    <th>Created Date</th>
+                                    <th>Category</th>
+                                    <th>Image</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>@item.Title</td>
+                                        <td>@item.CreatedDate.ToShortDateString()</td>
+                                        <td>@item.Category?.CategoryName</td>
+                                        <td>
+                                            @if (!string.IsNullOrEmpty(item.ImageUrl))
+                                            {
+                                                <img src="@item.ImageUrl" width="80" height="60" style="object-fit:cover;" />
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                        
+                        <a href="/Author/CreateArticle" class="btn btn-primary">Create New Article</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

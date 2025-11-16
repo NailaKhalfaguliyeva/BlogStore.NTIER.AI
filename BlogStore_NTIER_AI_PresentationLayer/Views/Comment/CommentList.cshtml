@@ -1,0 +1,37 @@
+﻿@model List<BlogStore_NTIER_AI_EntityLayer.Entities.Comment>
+@{
+    Layout = null;
+}
+
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+
+<div class="container">
+    <br /><br />
+    <table class="table table-bordered">
+        <tr>
+            <th>#</th>
+            <th>Name Surname</th>
+            <th>Article</th>
+            <th>Date</th>
+            <th>Comment Details</th>    
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CommentId</td>
+                <td>@item.AppUser.Name @item.AppUser.Surname</td>
+                <td>@item.Article.Title</td>
+                <td>@item.CommentDetail</td>
+                <td>@item.CommentDate.ToString("dd-MMM-yyyy")</td>
+                <td>@item.IsValid</td>
+                <td><a href="/Comment/UpdateComment/@item.CommentId" class="btn btn-success">Update</a></td>
+                <td><a href="/Comment/DeleteComment/@item.CommentId" class="btn btn-danger">Delete</a></td>
+            </tr>
+        }
+    </table>
+    <a href="/Comment/CreateComment/" class="btn btn-primary">Create a New Comment</a>
+</div>
